@@ -22,8 +22,8 @@ static const uint8_t GSM_TX_PIN = 11;   // Arduino TX → GSM RX
 // ========================
 //  RELAY LOGIC (active LOW typical)
 // ========================
-static const uint8_t RELAY_ON = LOW;
-static const uint8_t RELAY_OFF = HIGH;
+static const uint8_t RELAY_ON = HIGH;
+static const uint8_t RELAY_OFF = LOW;
 
 // ========================
 //  SOIL MOISTURE THRESHOLDS
